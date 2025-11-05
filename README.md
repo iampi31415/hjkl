@@ -1,7 +1,9 @@
-# hjkl-vim
+# hjkl
 
-By following the steps to add an add-on to your browser
-you can get this to follow your vim k,j,l,h movements.
-It does not support multipliers and so on.
+Just move around.
 
-It is _just_ to move around.
+- This is a single javascript file; the code will make the browser respond to pressing of h,j,k,l keys as they do in vim.
+
+- It does not support multipliers and so on, but you can set a variable `by` to determine how many pixels it scrolls by.
+
+- You will need to also upload the `manifest.json`.
